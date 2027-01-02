@@ -13,3 +13,5 @@ Start by running `npm install` inside the project folder
 `npm run start-prod` to run your production build
 
 Live: https://fs-pokedex-k8m5.onrender.com
+
+For exercises 21-22: https://github.com/AnkitP1603/FSO-Phonebook
